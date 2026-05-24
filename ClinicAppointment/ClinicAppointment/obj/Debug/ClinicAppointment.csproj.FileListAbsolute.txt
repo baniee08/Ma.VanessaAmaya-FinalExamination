@@ -1,0 +1,6 @@
+C:\Users\Lanny\OneDrive\Desktop\C# Vanessa\ClinicAppointment\ClinicAppointment\bin\Debug\ClinicAppointment.exe.config
+C:\Users\Lanny\OneDrive\Desktop\C# Vanessa\ClinicAppointment\ClinicAppointment\bin\Debug\ClinicAppointment.exe
+C:\Users\Lanny\OneDrive\Desktop\C# Vanessa\ClinicAppointment\ClinicAppointment\bin\Debug\ClinicAppointment.pdb
+C:\Users\Lanny\OneDrive\Desktop\C# Vanessa\ClinicAppointment\ClinicAppointment\obj\Debug\ClinicAppointment.csprojResolveAssemblyReference.cache
+C:\Users\Lanny\OneDrive\Desktop\C# Vanessa\ClinicAppointment\ClinicAppointment\obj\Debug\ClinicAppointment.exe
+C:\Users\Lanny\OneDrive\Desktop\C# Vanessa\ClinicAppointment\ClinicAppointment\obj\Debug\ClinicAppointment.pdb
